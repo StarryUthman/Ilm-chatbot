@@ -10,12 +10,15 @@ class LessonNote(BaseModel):
     subject: str
     topic: str
     class_level: str
+    duration: str
     objectives: list[str]
     previous_knowledge: str
     materials: list[str]
+    teaching_steps: list[str]
     activities: list[str]
     evaluation: list[str]
     assignment: str
+    reference_materials: list[str]
 
 
 def generate(topic: str, class_level: str, retries: int = 2) -> LessonNote:
@@ -24,6 +27,8 @@ def generate(topic: str, class_level: str, retries: int = 2) -> LessonNote:
         {
             "role": "system",
             "content": "You write lesson notes for Nigerian primary school teachers. "
+            "Rules: activities must be practical for a classroom with few resources, "
+            "safe for children, and never destroy living things or need special equipment. "
             "Reply with ONLY valid JSON matching this schema: " + schema,
         },
         {"role": "user", "content": f"Topic: {topic}. Class: {class_level}."},
@@ -45,14 +50,18 @@ def generate(topic: str, class_level: str, retries: int = 2) -> LessonNote:
 
 
 if __name__ == "__main__":
-    note = generate("Parts of a plant", "Primary 4")
-    print(f"{note.topic} ({note.class_level})\n")
-    print("Objectives:")
-    for o in note.objectives:
-        print(" -", o)
-    print("\nActivities:")
-    for a in note.activities:
-        print(" -", a)
-    print("\nEvaluation:")
-    for q in note.evaluation:
-        print(" -", q)
+    tests = [
+        ("Parts of a plant", "Primary 4"),
+        ("Addition of fractions", "Primary 5"),
+        ("Nigerian national symbols", "Primary 3"),
+        ("States of matter", "Primary 6"),
+        ("Personal hygiene", "Primary 2"),
+    ]
+    import os
+    os.makedirs("outputs", exist_ok=True)
+    for i, (topic, level) in enumerate(tests, 1):
+        print(f"Generating {i}: {topic}...")
+        note = generate(topic, level)
+        with open(f"outputs/test_{i}.json", "w", encoding="utf-8") as f:
+            f.write(note.model_dump_json(indent=2))
+    print("Done. Check the outputs folder.")
