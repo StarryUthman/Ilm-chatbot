@@ -1,0 +1,43 @@
+{
+  "subject": "Mathematics",
+  "topic": "Addition of Fractions",
+  "class_level": "Primary 5",
+  "duration": "45 minutes",
+  "objectives": [
+    "Students will understand how to find a common denominator for unlike fractions",
+    "Students will correctly add fractions with like and unlike denominators",
+    "Students will simplify the resulting fraction to its lowest terms",
+    "Students will apply addition of fractions to real‑life situations"
+  ],
+  "previous_knowledge": "Students should already recognise fractions, compare fractions, and add whole numbers confidently",
+  "materials": [
+    "Whiteboard or blackboard",
+    "Chalk or markers",
+    "Colour‑printed paper strips representing unit fractions (e.g., 1/2, 1/3, 1/4)",
+    "Pencil and eraser",
+    "Worksheet with practice problems"
+  ],
+  "teaching_steps": [
+    "Recall definition of a fraction and what numerator/denominator represent",
+    "Demonstrate adding fractions with the same denominator using the board",
+    "Introduce finding a common denominator for unlike fractions with a simple example",
+    "Show step‑by‑step addition: find LCM, convert, add numerators, simplify",
+    "Work through a few examples together, encouraging student input"
+  ],
+  "activities": [
+    "Group activity: each group uses paper fraction strips to model adding 1/3 + 1/4 and records the steps on chart paper",
+    "Partner game: one student writes two fractions on a slip, the partner finds a common denominator and adds them within 2 minutes",
+    "Individual worksheet: five addition problems ranging from like‑denominator to unlike‑denominator fractions"
+  ],
+  "evaluation": [
+    "Observe group work for correct use of common denominators",
+    "Ask three rapid‑fire questions orally to check understanding",
+    "Collect worksheets and quickly mark for accuracy"
+  ],
+  "assignment": "Complete the attached worksheet: add the following fractions and simplify – 2/5 + 3/5, 1/6 + 2/9, 3/8 + 1/8, 5/12 + 7/12, 2/7 + 3/14",
+  "reference_materials": [
+    "Nigerian Primary School Mathematics Textbook – Grade 5, Chapter on Fractions",
+    "BBC Bitesize – Adding Fractions (printable version)",
+    "Teacher’s Guide to Fraction Strips (PDF)"
+  ]
+}
